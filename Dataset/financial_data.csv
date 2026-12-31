@@ -1,0 +1,301 @@
+Transaction_ID,Date,Department,Category,Type,Description,Amount
+TXN-0001,2026-01-01,Marketing,Content Creation,Expense,Freelance copywriting,39226.45
+TXN-0002,2026-01-01,IT,Cybersecurity,Expense,Firewall license,18381.77
+TXN-0003,2026-01-03,Finance,Interest Income,Revenue,Fixed deposit interest,105552.7
+TXN-0004,2026-01-04,IT,Software Licensing,Revenue,SDK commercial license,60848.77
+TXN-0005,2026-01-10,Marketing,Affiliate Revenue,Revenue,Affiliate campaign commission,171365.26
+TXN-0006,2026-01-14,Sales,Product Sales,Revenue,Direct online sale,68422.29
+TXN-0007,2026-01-16,Sales,Service Revenue,Revenue,Consulting milestone payment,128206.09
+TXN-0008,2026-01-18,Sales,Subscription,Revenue,Annual license upgrade,74754.85
+TXN-0009,2026-01-22,Marketing,Digital Ads,Expense,Meta retargeting ads,50212.25
+TXN-0010,2026-01-27,Sales,Travel & Accommodation,Expense,Local travel reimbursement,9689.69
+TXN-0011,2026-01-28,IT,Cloud Hosting,Expense,AWS monthly bill,36014.95
+TXN-0012,2026-01-29,Sales,Service Revenue,Revenue,Consulting milestone payment,59177.24
+TXN-0013,2026-01-29,Sales,Product Sales,Revenue,Enterprise product order,102642.44
+TXN-0014,2026-01-29,Operations,Supply Chain,Expense,Packaging materials,16281.29
+TXN-0015,2026-01-30,Sales,Service Revenue,Revenue,Support retainer,147180.84
+TXN-0016,2026-01-31,IT,Software Subscriptions,Expense,Slack & Notion workspace,24700.98
+TXN-0017,2026-02-02,Marketing,Events & Sponsorship,Expense,Trade show booth,3589.65
+TXN-0018,2026-02-02,Marketing,Digital Ads,Expense,Meta retargeting ads,44314.77
+TXN-0019,2026-02-03,Marketing,Affiliate Revenue,Revenue,Partner referral payout,39617.6
+TXN-0020,2026-02-03,Sales,Subscription,Revenue,Team plan billing,132505.21
+TXN-0021,2026-02-07,Marketing,SEO Tools,Expense,Keyword analytics suite,69462.08
+TXN-0022,2026-02-09,HR,Training & Workshops,Expense,Leadership seminar,28779.61
+TXN-0023,2026-02-11,Operations,Logistics Fee,Revenue,Shipping recovery,81622.97
+TXN-0024,2026-02-11,Sales,Product Sales,Revenue,Enterprise product order,15441.49
+TXN-0025,2026-02-14,Sales,Service Revenue,Revenue,Support retainer,115704.73
+TXN-0026,2026-02-14,Sales,Subscription,Revenue,Team plan billing,93979.74
+TXN-0027,2026-02-16,Sales,Subscription,Revenue,Team plan billing,171879.74
+TXN-0028,2026-02-16,IT,Cybersecurity,Expense,Firewall license,39878.16
+TXN-0029,2026-02-17,Sales,Product Sales,Revenue,Direct online sale,47808.21
+TXN-0030,2026-02-18,Marketing,Content Creation,Expense,Freelance copywriting,81194.59
+TXN-0031,2026-02-21,HR,Salaries & Wages,Expense,Contractor payout,74864.21
+TXN-0032,2026-02-22,IT,Cloud Hosting,Expense,GCP storage & compute,5606.18
+TXN-0033,2026-02-23,Finance,Interest Income,Revenue,Fixed deposit interest,137498.75
+TXN-0034,2026-02-24,Operations,Utilities,Expense,Electricity & water bill,33660.94
+TXN-0035,2026-02-24,Sales,Subscription,Revenue,Monthly SaaS renewal,80301.5
+TXN-0036,2026-02-25,Marketing,Digital Ads,Expense,Meta retargeting ads,50076.2
+TXN-0037,2026-02-27,Finance,Legal & Compliance,Expense,Contract review fee,7749.86
+TXN-0038,2026-02-27,Sales,Travel & Accommodation,Expense,Local travel reimbursement,5954.31
+TXN-0039,2026-02-28,Operations,Maintenance Contract,Revenue,Quarterly AMC billing,110482.98
+TXN-0040,2026-02-28,HR,Recruitment,Expense,Staffing agency fee,31790.18
+TXN-0041,2026-03-04,Marketing,Content Creation,Expense,Freelance copywriting,53237.49
+TXN-0042,2026-03-04,Sales,Subscription,Revenue,Annual license upgrade,25363.18
+TXN-0043,2026-03-04,Finance,Bank Charges,Expense,Account maintenance fee,5155.29
+TXN-0044,2026-03-05,Operations,Equipment Repair,Expense,Printer maintenance,76360.27
+TXN-0045,2026-03-06,HR,Training & Workshops,Expense,Upskilling bootcamp,74683.61
+TXN-0046,2026-03-06,Operations,Utilities,Expense,Electricity & water bill,69670.34
+TXN-0047,2026-03-08,HR,Salaries & Wages,Expense,Contractor payout,48831.61
+TXN-0048,2026-03-09,Sales,Subscription,Revenue,Annual license upgrade,43980.61
+TXN-0049,2026-03-09,Operations,Supply Chain,Expense,Inventory restocking,71098.75
+TXN-0050,2026-03-12,HR,Salaries & Wages,Expense,Monthly payroll run,73610.44
+TXN-0051,2026-03-13,Marketing,Events & Sponsorship,Expense,Trade show booth,39336.72
+TXN-0052,2026-03-15,HR,Employee Benefits,Expense,Health insurance premium,14633.72
+TXN-0053,2026-03-16,Finance,Bank Charges,Expense,Wire transfer fees,57206.73
+TXN-0054,2026-03-17,IT,Tech Consulting,Revenue,System audit fee,51108.79
+TXN-0055,2026-03-20,IT,Cybersecurity,Expense,Firewall license,34550.92
+TXN-0056,2026-03-21,Sales,Subscription,Revenue,Annual license upgrade,48593.56
+TXN-0057,2026-03-22,Marketing,Content Creation,Expense,Video production agency,44629.9
+TXN-0058,2026-03-22,Sales,Client Entertainment,Expense,Hospitality expenses,55392.97
+TXN-0059,2026-03-23,Marketing,SEO Tools,Expense,Backlink monitoring tool,66506.11
+TXN-0060,2026-03-24,HR,Salaries & Wages,Expense,Contractor payout,43065.67
+TXN-0061,2026-03-24,Sales,Travel & Accommodation,Expense,Conference hotel stay,10520.51
+TXN-0062,2026-03-26,Marketing,Content Creation,Expense,Freelance copywriting,26390.44
+TXN-0063,2026-03-30,Sales,Service Revenue,Revenue,Support retainer,101253.43
+TXN-0064,2026-03-31,Sales,Service Revenue,Revenue,Support retainer,33752.14
+TXN-0065,2026-04-03,HR,Training & Workshops,Expense,Upskilling bootcamp,9565.65
+TXN-0066,2026-04-07,Finance,Investment Return,Revenue,Mutual fund dividend,156242.14
+TXN-0067,2026-04-08,Sales,Service Revenue,Revenue,Consulting milestone payment,82831.88
+TXN-0068,2026-04-08,Sales,Service Revenue,Revenue,Support retainer,140097.17
+TXN-0069,2026-04-08,Finance,Taxes,Expense,GST advance payment,57347.04
+TXN-0070,2026-04-09,Marketing,Digital Ads,Expense,Meta retargeting ads,31793.98
+TXN-0071,2026-04-12,Sales,Subscription,Revenue,Monthly SaaS renewal,31813.72
+TXN-0072,2026-04-16,Operations,Office Rent,Expense,Coworking space rent,42112.34
+TXN-0073,2026-04-19,Finance,Legal & Compliance,Expense,Contract review fee,56745.97
+TXN-0074,2026-04-20,Sales,Subscription,Revenue,Annual license upgrade,83602.75
+TXN-0075,2026-04-21,Finance,Interest Income,Revenue,Treasury bill yield,30958.2
+TXN-0076,2026-04-22,Finance,Audit Fees,Expense,Statutory audit retainer,7687.55
+TXN-0077,2026-04-22,Marketing,Content Creation,Expense,Video production agency,52683.2
+TXN-0078,2026-04-24,Marketing,Content Creation,Expense,Freelance copywriting,48384.78
+TXN-0079,2026-04-24,Operations,Office Rent,Expense,Coworking space rent,7367.06
+TXN-0080,2026-04-26,IT,Software Subscriptions,Expense,Slack & Notion workspace,7890.32
+TXN-0081,2026-04-30,Marketing,Affiliate Revenue,Revenue,Affiliate campaign commission,156637.01
+TXN-0082,2026-05-01,IT,Tech Consulting,Revenue,Implementation advisory,19030.19
+TXN-0083,2026-05-02,Sales,Subscription,Revenue,Monthly SaaS renewal,134353.17
+TXN-0084,2026-05-02,Sales,Product Sales,Revenue,Bulk retail order,163903.07
+TXN-0085,2026-05-02,Operations,Utilities,Expense,High-speed fiber internet,5032.48
+TXN-0086,2026-05-03,Marketing,SEO Tools,Expense,Keyword analytics suite,33162.96
+TXN-0087,2026-05-06,Finance,Audit Fees,Expense,Statutory audit retainer,36984.16
+TXN-0088,2026-05-08,IT,Cybersecurity,Expense,Firewall license,78912.63
+TXN-0089,2026-05-09,Sales,Commission,Expense,Q-end sales payout,54251.83
+TXN-0090,2026-05-11,Marketing,SEO Tools,Expense,Backlink monitoring tool,58564.09
+TXN-0091,2026-05-12,Finance,Legal & Compliance,Expense,Regulatory filing,68947.07
+TXN-0092,2026-05-14,Sales,Commission,Expense,Q-end sales payout,11889.01
+TXN-0093,2026-05-14,Marketing,Content Creation,Expense,Freelance copywriting,65420.84
+TXN-0094,2026-05-15,Sales,Subscription,Revenue,Annual license upgrade,107549.63
+TXN-0095,2026-05-19,Marketing,Events & Sponsorship,Expense,Industry summit pass,12803.49
+TXN-0096,2026-05-20,IT,Software Licensing,Revenue,SDK commercial license,16007.46
+TXN-0097,2026-05-21,Marketing,Events & Sponsorship,Expense,Industry summit pass,30539.5
+TXN-0098,2026-05-21,Sales,Service Revenue,Revenue,Support retainer,170774.79
+TXN-0099,2026-05-21,HR,Training & Workshops,Expense,Upskilling bootcamp,28453.44
+TXN-0100,2026-05-22,IT,Hardware Purchase,Expense,New developer laptops,71275.53
+TXN-0101,2026-05-23,Sales,Subscription,Revenue,Monthly SaaS renewal,97342.25
+TXN-0102,2026-05-25,IT,Software Subscriptions,Expense,CRM platform license,67601.9
+TXN-0103,2026-05-26,HR,Training & Workshops,Expense,Upskilling bootcamp,70110.72
+TXN-0104,2026-05-27,Operations,Supply Chain,Expense,Packaging materials,55202.67
+TXN-0105,2026-05-27,Finance,Bank Charges,Expense,Account maintenance fee,39785.32
+TXN-0106,2026-05-28,Finance,Taxes,Expense,GST advance payment,65350.31
+TXN-0107,2026-05-29,Finance,Audit Fees,Expense,Statutory audit retainer,25793.84
+TXN-0108,2026-05-29,Marketing,Sponsored Content,Revenue,Brand collaboration fee,36315.64
+TXN-0109,2026-05-30,Marketing,Events & Sponsorship,Expense,Industry summit pass,18359.74
+TXN-0110,2026-06-01,Sales,Product Sales,Revenue,Direct online sale,103132.29
+TXN-0111,2026-06-02,Operations,Equipment Repair,Expense,AC servicing,39616.89
+TXN-0112,2026-06-04,Operations,Office Rent,Expense,Monthly lease payment,31470.71
+TXN-0113,2026-06-05,Finance,Interest Income,Revenue,Fixed deposit interest,79126.56
+TXN-0114,2026-06-07,Marketing,Digital Ads,Expense,Meta retargeting ads,20226.28
+TXN-0115,2026-06-07,HR,Training & Workshops,Expense,Leadership seminar,13197.0
+TXN-0116,2026-06-08,IT,Tech Consulting,Revenue,Implementation advisory,99229.74
+TXN-0117,2026-06-08,HR,Employee Benefits,Expense,Team wellness program,6002.9
+TXN-0118,2026-06-09,HR,Employee Benefits,Expense,Team wellness program,80200.59
+TXN-0119,2026-06-10,Sales,Subscription,Revenue,Team plan billing,64499.52
+TXN-0120,2026-06-11,Finance,Audit Fees,Expense,Statutory audit retainer,53935.06
+TXN-0121,2026-06-11,Sales,Service Revenue,Revenue,Support retainer,151112.99
+TXN-0122,2026-06-13,Finance,Legal & Compliance,Expense,Contract review fee,14283.17
+TXN-0123,2026-06-13,IT,Hardware Purchase,Expense,Office monitors & docks,72811.69
+TXN-0124,2026-06-16,Sales,Commission,Expense,Regional manager bonus,10226.65
+TXN-0125,2026-06-20,Operations,Utilities,Expense,High-speed fiber internet,16054.22
+TXN-0126,2026-06-20,Sales,Service Revenue,Revenue,Support retainer,43889.71
+TXN-0127,2026-06-23,Operations,Logistics Fee,Revenue,Shipping recovery,103487.15
+TXN-0128,2026-06-24,Sales,Service Revenue,Revenue,Support retainer,113376.92
+TXN-0129,2026-06-26,IT,Cybersecurity,Expense,Firewall license,82795.49
+TXN-0130,2026-06-26,Marketing,Content Creation,Expense,Freelance copywriting,60634.11
+TXN-0131,2026-06-26,Sales,Product Sales,Revenue,Direct online sale,136305.85
+TXN-0132,2026-06-28,Operations,Supply Chain,Expense,Inventory restocking,15935.24
+TXN-0133,2026-06-30,Sales,Service Revenue,Revenue,Support retainer,138340.09
+TXN-0134,2026-06-30,Sales,Product Sales,Revenue,Direct online sale,94561.25
+TXN-0135,2026-07-01,Operations,Supply Chain,Expense,Packaging materials,45363.43
+TXN-0136,2026-07-05,HR,Salaries & Wages,Expense,Monthly payroll run,57223.59
+TXN-0137,2026-07-05,IT,Cybersecurity,Expense,Firewall license,19691.78
+TXN-0138,2026-07-09,HR,Recruitment,Expense,Staffing agency fee,13450.53
+TXN-0139,2026-07-09,IT,Cybersecurity,Expense,Firewall license,75603.93
+TXN-0140,2026-07-09,Sales,Product Sales,Revenue,Bulk retail order,31393.51
+TXN-0141,2026-07-10,Sales,Product Sales,Revenue,Direct online sale,160898.75
+TXN-0142,2026-07-10,Operations,Supply Chain,Expense,Packaging materials,36686.31
+TXN-0143,2026-07-13,Sales,Subscription,Revenue,Team plan billing,161099.54
+TXN-0144,2026-07-14,Sales,Client Entertainment,Expense,Client dinner meeting,59138.37
+TXN-0145,2026-07-14,Sales,Commission,Expense,Regional manager bonus,71462.7
+TXN-0146,2026-07-14,Marketing,Content Creation,Expense,Video production agency,42979.09
+TXN-0147,2026-07-15,IT,Tech Consulting,Revenue,Implementation advisory,91089.74
+TXN-0148,2026-07-15,Finance,Taxes,Expense,Professional tax,11132.63
+TXN-0149,2026-07-17,Marketing,Sponsored Content,Revenue,Webinar sponsorship,167511.23
+TXN-0150,2026-07-18,Finance,Interest Income,Revenue,Treasury bill yield,145105.8
+TXN-0151,2026-07-18,Finance,Investment Return,Revenue,Short-term bond gain,50404.12
+TXN-0152,2026-07-22,Operations,Utilities,Expense,High-speed fiber internet,14449.69
+TXN-0153,2026-07-23,IT,Cybersecurity,Expense,Penetration testing,54397.53
+TXN-0154,2026-07-30,Sales,Subscription,Revenue,Annual license upgrade,78702.99
+TXN-0155,2026-07-30,Operations,Office Rent,Expense,Monthly lease payment,82735.14
+TXN-0156,2026-08-01,Marketing,Content Creation,Expense,Video production agency,26192.8
+TXN-0157,2026-08-02,IT,Software Subscriptions,Expense,CRM platform license,39942.19
+TXN-0158,2026-08-03,Finance,Bank Charges,Expense,Account maintenance fee,7278.74
+TXN-0159,2026-08-05,Operations,Maintenance Contract,Revenue,Quarterly AMC billing,120123.71
+TXN-0160,2026-08-06,IT,Hardware Purchase,Expense,New developer laptops,84948.63
+TXN-0161,2026-08-08,IT,Software Licensing,Revenue,API access fee,155179.98
+TXN-0162,2026-08-08,Operations,Office Rent,Expense,Coworking space rent,5374.16
+TXN-0163,2026-08-09,Marketing,Content Creation,Expense,Freelance copywriting,35695.88
+TXN-0164,2026-08-11,Marketing,SEO Tools,Expense,Keyword analytics suite,34586.03
+TXN-0165,2026-08-11,Sales,Subscription,Revenue,Annual license upgrade,116625.54
+TXN-0166,2026-08-14,Marketing,Content Creation,Expense,Freelance copywriting,12355.15
+TXN-0167,2026-08-14,Sales,Travel & Accommodation,Expense,Local travel reimbursement,14820.74
+TXN-0168,2026-08-15,Sales,Service Revenue,Revenue,Consulting milestone payment,108823.86
+TXN-0169,2026-08-15,Finance,Investment Return,Revenue,Short-term bond gain,174894.11
+TXN-0170,2026-08-15,IT,Cybersecurity,Expense,Penetration testing,25399.68
+TXN-0171,2026-08-16,Marketing,Sponsored Content,Revenue,Webinar sponsorship,60301.63
+TXN-0172,2026-08-19,IT,Cloud Hosting,Expense,AWS monthly bill,26624.6
+TXN-0173,2026-08-19,Sales,Commission,Expense,Q-end sales payout,44373.02
+TXN-0174,2026-08-20,Sales,Service Revenue,Revenue,Annual service contract,121369.97
+TXN-0175,2026-08-21,Marketing,Content Creation,Expense,Freelance copywriting,70438.22
+TXN-0176,2026-08-23,Sales,Product Sales,Revenue,Enterprise product order,67073.31
+TXN-0177,2026-08-24,Marketing,Events & Sponsorship,Expense,Trade show booth,4940.48
+TXN-0178,2026-08-28,Finance,Audit Fees,Expense,Statutory audit retainer,51535.21
+TXN-0179,2026-08-28,Finance,Interest Income,Revenue,Treasury bill yield,174599.51
+TXN-0180,2026-08-29,Sales,Service Revenue,Revenue,Annual service contract,122273.78
+TXN-0181,2026-08-29,Marketing,Digital Ads,Expense,Google Ads campaign,30043.9
+TXN-0182,2026-09-01,Marketing,Content Creation,Expense,Freelance copywriting,54393.37
+TXN-0183,2026-09-04,Operations,Office Rent,Expense,Monthly lease payment,26375.17
+TXN-0184,2026-09-05,Finance,Interest Income,Revenue,Treasury bill yield,46450.71
+TXN-0185,2026-09-05,Marketing,SEO Tools,Expense,Backlink monitoring tool,79493.88
+TXN-0186,2026-09-05,Sales,Service Revenue,Revenue,Support retainer,63818.94
+TXN-0187,2026-09-06,Sales,Subscription,Revenue,Annual license upgrade,134489.93
+TXN-0188,2026-09-06,Sales,Travel & Accommodation,Expense,Client visit flights,27254.95
+TXN-0189,2026-09-07,Operations,Logistics Fee,Revenue,Shipping recovery,119141.57
+TXN-0190,2026-09-07,HR,Training & Workshops,Expense,Upskilling bootcamp,21082.51
+TXN-0191,2026-09-08,Sales,Client Entertainment,Expense,Hospitality expenses,60999.31
+TXN-0192,2026-09-09,IT,Cloud Hosting,Expense,GCP storage & compute,52880.39
+TXN-0193,2026-09-13,HR,Salaries & Wages,Expense,Monthly payroll run,61920.63
+TXN-0194,2026-09-15,Marketing,Digital Ads,Expense,Meta retargeting ads,21412.18
+TXN-0195,2026-09-16,Marketing,SEO Tools,Expense,Keyword analytics suite,63979.75
+TXN-0196,2026-09-17,HR,Employee Benefits,Expense,Team wellness program,6569.82
+TXN-0197,2026-09-18,Marketing,Content Creation,Expense,Video production agency,12458.02
+TXN-0198,2026-09-20,Sales,Service Revenue,Revenue,Support retainer,126950.23
+TXN-0199,2026-09-23,Sales,Service Revenue,Revenue,Annual service contract,86050.18
+TXN-0200,2026-09-30,Operations,Maintenance Contract,Revenue,Quarterly AMC billing,58734.34
+TXN-0201,2026-09-30,IT,Hardware Purchase,Expense,New developer laptops,35559.84
+TXN-0202,2026-10-02,IT,Hardware Purchase,Expense,New developer laptops,27067.01
+TXN-0203,2026-10-02,Finance,Bank Charges,Expense,Wire transfer fees,63565.58
+TXN-0204,2026-10-03,IT,Software Subscriptions,Expense,CRM platform license,38366.39
+TXN-0205,2026-10-03,Operations,Supply Chain,Expense,Inventory restocking,72840.48
+TXN-0206,2026-10-04,Sales,Service Revenue,Revenue,Support retainer,40212.87
+TXN-0207,2026-10-06,IT,Cloud Hosting,Expense,GCP storage & compute,79404.0
+TXN-0208,2026-10-07,Operations,Equipment Repair,Expense,AC servicing,25380.7
+TXN-0209,2026-10-09,Sales,Subscription,Revenue,Monthly SaaS renewal,174884.38
+TXN-0210,2026-10-09,Sales,Subscription,Revenue,Annual license upgrade,35035.3
+TXN-0211,2026-10-10,Marketing,Digital Ads,Expense,Meta retargeting ads,80658.98
+TXN-0212,2026-10-10,IT,Tech Consulting,Revenue,System audit fee,97972.52
+TXN-0213,2026-10-11,HR,Employee Benefits,Expense,Health insurance premium,53179.77
+TXN-0214,2026-10-13,Marketing,Digital Ads,Expense,Meta retargeting ads,46998.93
+TXN-0215,2026-10-13,IT,Tech Consulting,Revenue,System audit fee,28447.83
+TXN-0216,2026-10-15,HR,Employee Benefits,Expense,Team wellness program,32683.71
+TXN-0217,2026-10-15,Marketing,Digital Ads,Expense,LinkedIn sponsored posts,70556.14
+TXN-0218,2026-10-16,Finance,Interest Income,Revenue,Treasury bill yield,36855.33
+TXN-0219,2026-10-16,Finance,Interest Income,Revenue,Fixed deposit interest,107082.05
+TXN-0220,2026-10-17,IT,Tech Consulting,Revenue,Implementation advisory,115566.14
+TXN-0221,2026-10-17,Operations,Office Rent,Expense,Coworking space rent,71292.79
+TXN-0222,2026-10-18,Finance,Investment Return,Revenue,Mutual fund dividend,176367.44
+TXN-0223,2026-10-18,Sales,Service Revenue,Revenue,Consulting milestone payment,76382.21
+TXN-0224,2026-10-19,Sales,Subscription,Revenue,Monthly SaaS renewal,84172.11
+TXN-0225,2026-10-20,HR,Recruitment,Expense,Staffing agency fee,69214.75
+TXN-0226,2026-10-20,IT,Software Licensing,Revenue,API access fee,173024.19
+TXN-0227,2026-10-20,Finance,Legal & Compliance,Expense,Regulatory filing,44238.35
+TXN-0228,2026-10-21,Marketing,Content Creation,Expense,Video production agency,36212.65
+TXN-0229,2026-10-23,Sales,Service Revenue,Revenue,Annual service contract,100786.86
+TXN-0230,2026-10-26,HR,Training & Workshops,Expense,Leadership seminar,19749.25
+TXN-0231,2026-10-27,Marketing,Events & Sponsorship,Expense,Trade show booth,81783.87
+TXN-0232,2026-11-02,Finance,Audit Fees,Expense,Quarterly internal audit,58900.25
+TXN-0233,2026-11-03,Sales,Service Revenue,Revenue,Support retainer,56310.7
+TXN-0234,2026-11-03,HR,Recruitment,Expense,Job portal listing,25652.29
+TXN-0235,2026-11-03,Sales,Product Sales,Revenue,Enterprise product order,141086.55
+TXN-0236,2026-11-05,Sales,Travel & Accommodation,Expense,Client visit flights,81005.96
+TXN-0237,2026-11-07,Marketing,Events & Sponsorship,Expense,Industry summit pass,35717.37
+TXN-0238,2026-11-08,HR,Salaries & Wages,Expense,Contractor payout,22486.5
+TXN-0239,2026-11-10,Sales,Commission,Expense,Q-end sales payout,13056.27
+TXN-0240,2026-11-11,Sales,Client Entertainment,Expense,Hospitality expenses,40559.49
+TXN-0241,2026-11-11,HR,Recruitment,Expense,Job portal listing,17038.45
+TXN-0242,2026-11-13,Sales,Product Sales,Revenue,Enterprise product order,152171.93
+TXN-0243,2026-11-14,Sales,Client Entertainment,Expense,Client dinner meeting,54516.34
+TXN-0244,2026-11-15,Sales,Subscription,Revenue,Monthly SaaS renewal,108054.98
+TXN-0245,2026-11-16,Operations,Maintenance Contract,Revenue,Quarterly AMC billing,82791.67
+TXN-0246,2026-11-16,IT,Cloud Hosting,Expense,AWS monthly bill,9660.27
+TXN-0247,2026-11-17,HR,Recruitment,Expense,Staffing agency fee,12411.66
+TXN-0248,2026-11-18,IT,Software Licensing,Revenue,API access fee,110629.68
+TXN-0249,2026-11-18,HR,Employee Benefits,Expense,Team wellness program,73868.24
+TXN-0250,2026-11-18,Marketing,SEO Tools,Expense,Backlink monitoring tool,54773.58
+TXN-0251,2026-11-19,HR,Employee Benefits,Expense,Team wellness program,35771.53
+TXN-0252,2026-11-19,IT,Tech Consulting,Revenue,System audit fee,105888.44
+TXN-0253,2026-11-21,Operations,Supply Chain,Expense,Packaging materials,10568.47
+TXN-0254,2026-11-21,Finance,Interest Income,Revenue,Treasury bill yield,84272.36
+TXN-0255,2026-11-22,Operations,Maintenance Contract,Revenue,Quarterly AMC billing,125578.9
+TXN-0256,2026-11-23,Operations,Office Rent,Expense,Coworking space rent,41490.55
+TXN-0257,2026-11-24,Sales,Product Sales,Revenue,Enterprise product order,38023.76
+TXN-0258,2026-11-25,IT,Cloud Hosting,Expense,GCP storage & compute,22972.65
+TXN-0259,2026-11-25,Sales,Subscription,Revenue,Annual license upgrade,36175.21
+TXN-0260,2026-11-25,Operations,Utilities,Expense,High-speed fiber internet,53684.89
+TXN-0261,2026-11-26,Operations,Office Rent,Expense,Coworking space rent,44696.06
+TXN-0262,2026-11-27,Operations,Utilities,Expense,High-speed fiber internet,19176.29
+TXN-0263,2026-11-28,Operations,Supply Chain,Expense,Inventory restocking,37070.21
+TXN-0264,2026-11-28,Sales,Product Sales,Revenue,Direct online sale,69767.57
+TXN-0265,2026-11-29,IT,Cybersecurity,Expense,Penetration testing,69373.3
+TXN-0266,2026-11-30,Sales,Product Sales,Revenue,Enterprise product order,153472.76
+TXN-0267,2026-12-02,Finance,Investment Return,Revenue,Short-term bond gain,117837.8
+TXN-0268,2026-12-02,Sales,Service Revenue,Revenue,Consulting milestone payment,20398.19
+TXN-0269,2026-12-05,Sales,Subscription,Revenue,Annual license upgrade,42496.39
+TXN-0270,2026-12-06,Sales,Product Sales,Revenue,Bulk retail order,44985.29
+TXN-0271,2026-12-06,Operations,Utilities,Expense,High-speed fiber internet,82115.6
+TXN-0272,2026-12-06,Sales,Subscription,Revenue,Team plan billing,124252.3
+TXN-0273,2026-12-07,Finance,Audit Fees,Expense,Statutory audit retainer,44584.05
+TXN-0274,2026-12-07,Finance,Bank Charges,Expense,Account maintenance fee,36298.16
+TXN-0275,2026-12-07,Finance,Audit Fees,Expense,Statutory audit retainer,52233.63
+TXN-0276,2026-12-08,Marketing,Content Creation,Expense,Video production agency,18730.89
+TXN-0277,2026-12-09,Sales,Travel & Accommodation,Expense,Local travel reimbursement,47614.72
+TXN-0278,2026-12-10,IT,Cybersecurity,Expense,Firewall license,23328.26
+TXN-0279,2026-12-11,Operations,Utilities,Expense,High-speed fiber internet,45555.03
+TXN-0280,2026-12-12,Sales,Subscription,Revenue,Monthly SaaS renewal,123710.37
+TXN-0281,2026-12-13,IT,Hardware Purchase,Expense,Office monitors & docks,22188.24
+TXN-0282,2026-12-14,HR,Training & Workshops,Expense,Upskilling bootcamp,30034.64
+TXN-0283,2026-12-14,Sales,Subscription,Revenue,Team plan billing,143916.48
+TXN-0284,2026-12-17,Marketing,Events & Sponsorship,Expense,Trade show booth,8174.24
+TXN-0285,2026-12-18,Marketing,Content Creation,Expense,Video production agency,35647.45
+TXN-0286,2026-12-18,Finance,Interest Income,Revenue,Fixed deposit interest,86259.63
+TXN-0287,2026-12-19,Marketing,Content Creation,Expense,Freelance copywriting,38896.23
+TXN-0288,2026-12-20,Marketing,SEO Tools,Expense,Keyword analytics suite,10630.37
+TXN-0289,2026-12-22,HR,Employee Benefits,Expense,Health insurance premium,40295.72
+TXN-0290,2026-12-23,Finance,Taxes,Expense,GST advance payment,18571.63
+TXN-0291,2026-12-23,HR,Salaries & Wages,Expense,Monthly payroll run,78232.54
+TXN-0292,2026-12-25,Sales,Client Entertainment,Expense,Hospitality expenses,25507.39
+TXN-0293,2026-12-25,Marketing,Events & Sponsorship,Expense,Trade show booth,80593.45
+TXN-0294,2026-12-26,Finance,Bank Charges,Expense,Wire transfer fees,16399.0
+TXN-0295,2026-12-26,Sales,Commission,Expense,Q-end sales payout,19364.97
+TXN-0296,2026-12-26,Sales,Subscription,Revenue,Team plan billing,157806.23
+TXN-0297,2026-12-27,Operations,Supply Chain,Expense,Packaging materials,6771.26
+TXN-0298,2026-12-29,IT,Tech Consulting,Revenue,System audit fee,26691.46
+TXN-0299,2026-12-30,Sales,Client Entertainment,Expense,Hospitality expenses,72366.56
+TXN-0300,2026-12-31,IT,Software Subscriptions,Expense,CRM platform license,44717.97
